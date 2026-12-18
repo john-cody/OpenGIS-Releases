@@ -25,6 +25,6 @@ Press **Ctrl + comma**, search for **Updates** and select **Check now** to check
 
 ## Getting started
 
-Press **F1** for the built-in field guide. Try a coordinate search, use **Add data** for layers and open **Basemap** to change imagery. USDA NAIP is the default on a fresh connected profile. Use **Downloads** to manage saved layers and imagery for offline work.
+Press **F1** for the built-in field guide. Try a coordinate search, use **Add data** for layers and open **Basemap** to change imagery. USGS Topo is the default on a fresh connected profile. USDA NAIP is available from Basemap. Use **Downloads** to manage saved layers and imagery for offline work.
 
 Online tools contact their respective data providers. Services, availability and coverage can change. Verify download dates and coverage before fieldwork. See the included Notices folder for third-party licenses. This independent project is not affiliated with or endorsed by the Open Geospatial Consortium or the agencies providing the data.
