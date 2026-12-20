@@ -15,6 +15,12 @@ The automatic **Source code** archives on GitHub contain this download guide onl
 
 Both downloads include the .NET runtime. The integrated window uses Microsoft Edge WebView2. No separate GIS installation is required. The packages are unsigned. Follow your organization's security policy and verify your download against **SHA256SUMS.txt** in the same release. In PowerShell, run `Get-FileHash` followed by the path to your downloaded file.
 
+## What changed in 0.2.17
+
+New maps use **US Albers (EPSG:5070)**. Use **Settings → Map projection → Current map** for an open project or **Map defaults** for future maps. Existing projects without a saved projection open in Web Mercator. Standard and layered geospatial PDFs now use the current map projection. Field and explicit Web Mercator PDFs still use EPSG:3857.
+
+Use the style designer for stacked strokes and more control over dashes. For large layers, choose display quality and Canvas worker settings. Optional CUDA processing has a CPU fallback. The local DuckDB library supports startup projects, and supported PostgreSQL and PostGIS tables can be edited with confirmation. Test on copies of your data. Production deployment approval and Windows publisher signing remain outstanding.
+
 ## Updates
 
 This public update channel starts with **v0.2.10**. If you have an older version, download the new build once using the link above.
