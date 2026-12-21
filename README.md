@@ -15,7 +15,20 @@ The automatic **Source code** archives on GitHub contain this download guide onl
 
 Both downloads include the .NET runtime. The integrated window uses Microsoft Edge WebView2. No separate GIS installation is required. The packages are unsigned. Follow your organization's security policy and verify your download against **SHA256SUMS.txt** in the same release. In PowerShell, run `Get-FileHash` followed by the path to your downloaded file.
 
-## What changed in 0.2.17
+## What changed in 0.2.20
+
+[OpenGIS 0.2.20 for Windows x64](https://github.com/john-cody/OpenGIS-Releases/releases/tag/v0.2.20) adds six cartography tools.
+
+- Open large local GeoTIFFs and downloaded Cloud Optimized GeoTIFFs from **Add data → Browse local files**. Keep the original raster when moving a project.
+- Design elevation shading with five colors, breaks in feet, lighting and contrast.
+- Pair regional terrain with a finer grid that appears as you zoom in.
+- Refine relief and political boundaries with a second light, ambient shading and adjustable glow.
+- Check symbols and labels against the visible map under **Style → Map contrast → Check rendered map**.
+- Use **Layout view → Print proof & tiled TIFF** for ICC soft proofs and RGB or CMYK TIFF output at a custom resolution, including 600 DPI.
+
+This release is an unsigned evaluation build. Back up projects before saving them in the new version.
+
+## Earlier changes in 0.2.17
 
 New maps use **US Albers (EPSG:5070)**. Use **Settings → Map projection → Current map** for an open project or **Map defaults** for future maps. Existing projects without a saved projection open in Web Mercator. Standard and layered geospatial PDFs now use the current map projection. Field and explicit Web Mercator PDFs still use EPSG:3857.
 
